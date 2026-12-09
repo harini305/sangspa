@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.vercel/
+*.log
+.env*
+.taste-skill/
+# Audit evidence, originals and working notes stay local only
+docs/

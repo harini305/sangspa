@@ -1,0 +1,796 @@
+{
+ "ubud-1-loby-ssy": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/1.LOBY-SSY.jpg"
+ },
+ "ubud-2-garden-ssy": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/2.-GARDEN-SSY.jpg"
+ },
+ "ubud-3-couple-room-ssy": {
+  "w": 1500,
+  "h": 844,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/3.-COUPLE-ROOM-SSY.jpg"
+ },
+ "ubud-4-single-room-ssy": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/4.-SINGLE-ROOM-SSY.jpg"
+ },
+ "ubud-6-salon-area-ssy": {
+  "w": 1500,
+  "h": 844,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/6.salon-area-ssy.jpg"
+ },
+ "ubud-dsc04054": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/DSC04054.jpg"
+ },
+ "ubud-menu-aromatic-facial": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-aromatic-facial.jpg"
+ },
+ "ubud-menu-bali-reflexology-massage": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-bali-reflexology-massage.jpg"
+ },
+ "ubud-menu-bliss-hair-wash": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-bliss-hair-wash.jpg"
+ },
+ "ubud-menu-body-massage-mask": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-body-massage-mask.jpg"
+ },
+ "ubud-menu-combination-massage": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-combination-massage.jpg"
+ },
+ "ubud-menu-eat-pray-love-package": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-eat-pray-love-package.jpg"
+ },
+ "ubud-menu-good-karma-body-massage": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-good-karma-body-massage.jpg"
+ },
+ "ubud-menu-hair-spa": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-hair-spa.jpg"
+ },
+ "ubud-menu-holistic-spa-package": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-holistic-spa-package.jpg"
+ },
+ "ubud-menu-honey-cucumber-facial": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-honey-cucumber-facial.jpg"
+ },
+ "ubud-menu-hot-stone-body-massage": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-hot-stone-body-massage.jpg"
+ },
+ "ubud-menu-intuitive-relaxing-massage": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-intuitive-relaxing-massage.jpg"
+ },
+ "ubud-menu-realxing-spa-package": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-realxing-spa-package.jpg"
+ },
+ "ubud-menu-salinan-body-massage-scrub": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-salinan-body-massage-scrub.jpg"
+ },
+ "ubud-menu-salinan-eat-pray-love-spa-package": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-salinan-eat-pray-love-spa-package.jpg"
+ },
+ "moment-dsc02383": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-visual-serenitydsc02383.jpg"
+ },
+ "moment-dsc02539": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-visual-serenitydsc02539.jpg"
+ },
+ "moment-dsc02561": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-visual-serenitydsc02561.jpg"
+ },
+ "moment-dsc03041": {
+  "w": 1500,
+  "h": 2666,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-visual-serenitydsc03041.jpg"
+ },
+ "moment-dsc03118": {
+  "w": 1500,
+  "h": 2666,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-visual-serenitydsc03118.jpg"
+ },
+ "moment-dsc04080": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-visual-serenitydsc04080.jpg"
+ },
+ "moment-dsc05895": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yoga-visual-serenitydsc05895.jpg"
+ },
+ "ubud-menu-dsc02715": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yogadsc02715.jpeg"
+ },
+ "ubud-menu-dsc03199": {
+  "w": 1500,
+  "h": 844,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yogadsc03199.jpeg"
+ },
+ "ubud-menu-dsc05914": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-ubud/sang-spa-yogadsc05914.jpeg"
+ },
+ "trop-fac-1-loby-sst": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-facilities-1.-loby-sst.jpg"
+ },
+ "trop-fac-2-garden-sst": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-facilities-2.-garden-sst.jpg"
+ },
+ "trop-fac-3-couple-room-sst": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-facilities-3.-couple-room-sst.jpg"
+ },
+ "trop-fac-4-single-room-sst": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-facilities-4.-single-room-sst.jpg"
+ },
+ "trop-fac-5-bathtub-sst": {
+  "w": 1500,
+  "h": 1125,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-facilities-5.-bathtub-sst.jpg"
+ },
+ "trop-fac-6-salon-sst": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-facilities-6.-salon-sst.jpg"
+ },
+ "trop-fac-7-toilet-sst": {
+  "w": 1500,
+  "h": 844,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-facilities-7.toilet-sst.jpg"
+ },
+ "trop-fac-8-hallway": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-facilities-8.-hallway.jpg"
+ },
+ "trop-fac-dsc02710": {
+  "w": 1500,
+  "h": 844,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-facilities-dsc02710.jpg"
+ },
+ "trop-menu-aromatic-facial": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-aromatic-facial.jpg"
+ },
+ "trop-menu-bliss-hair-wash": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-bliss-hair-wash.jpg"
+ },
+ "trop-menu-body-massage-scrub-mask": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-body-massage-scrub-mask.jpg"
+ },
+ "trop-menu-body-massage-scrub-mask1": {
+  "w": 1350,
+  "h": 1080,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-body-massage-scrub-mask1.jpg"
+ },
+ "trop-menu-good-karma": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-good-karma.jpg"
+ },
+ "trop-menu-hair-spa": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-hair-spa.jpg"
+ },
+ "trop-menu-ho6t-stone": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-ho6t-stone.jpg"
+ },
+ "trop-menu-holistic-spa-package": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-holistic-spa-package.jpg"
+ },
+ "trop-menu-honey-cucumber-facial": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-honey-cucumber-facial.jpg"
+ },
+ "trop-menu-intuitive-relaxing-massage": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-intuitive-relaxing-massage.jpg"
+ },
+ "trop-menu-realxing-spa-package": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-realxing-spa-package.jpg"
+ },
+ "trop-menu-salinan-body-massage-scrub": {
+  "w": 1350,
+  "h": 1080,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-salinan-body-massage-scrub.jpg"
+ },
+ "trop-menu-salinan-combination-massage": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-salinan-combination-massage.jpg"
+ },
+ "trop-menu-salinan-eat-pray-love-spa-package": {
+  "w": 1500,
+  "h": 2000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-salinan-eat-pray-love-spa-package.jpg"
+ },
+ "trop-menu-salinan-traditional-balinese-massage": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-salinan-traditional-balinese-massage.jpg"
+ },
+ "trop-menu-traditional-balinese-massage": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-tropical-menu-traditional-balinese-massage.jpg"
+ },
+ "trop-tropical": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/SANG-SPA-TROPICAL.jpg"
+ },
+ "trop-moment-dsc01803": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-yoga-visual-serenitydsc01803.jpg.jpeg"
+ },
+ "trop-moment-escape-into-the-wild": {
+  "w": 1500,
+  "h": 844,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-yoga-visual-serenityescape-into-the-wild.jpeg"
+ },
+ "trop-moment-feb": {
+  "w": 1080,
+  "h": 1080,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/sang-spa-yoga-visual-serenityfeb.jpeg"
+ },
+ "trop-seven-chakra-crystal-healing-1": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/seven-chakra-crystal-healing-1.jpg"
+ },
+ "trop-sound-chakra-crystal-healing-1-1": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "branch-tropical/Sound-chakra-crystal-healing-1-1.jpg"
+ },
+ "gal-facial": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "home-gallery/Facial.jpg"
+ },
+ "gal-hair-spa": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "home-gallery/hair-spa.jpg"
+ },
+ "gal-hot-stone": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "home-gallery/HOT-STONE-.jpg"
+ },
+ "gal-reflexology": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "home-gallery/reflexology_.jpg"
+ },
+ "gal-moment-dsc06009": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "home-gallery/sang-spa-yoga-visual-serenitydsc06009.jpeg"
+ },
+ "home-menu-traditional-balinese-massage-1": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "home-treatment-menu/Traditional-Balinese-Massage-1.jpg"
+ },
+ "retreat-8": {
+  "w": 1499,
+  "h": 1062,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "healing-retreat/8.jpg"
+ },
+ "retreat-moment-dsc00690-111": {
+  "w": 1080,
+  "h": 1080,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "healing-retreat/sang-spa-yoga-visual-serenitydsc00690-111.jpeg"
+ },
+ "retreat-moment-healing-retreat": {
+  "w": 1500,
+  "h": 844,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "healing-retreat/sang-spa-yoga-visual-serenityhealing-retreat.jpg.jpeg"
+ },
+ "blog-balinesse-body-renewal": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "blog/Balinesse-Body-Renewal.jpg"
+ },
+ "blog-balinesse-couple-cleansing": {
+  "w": 1500,
+  "h": 2250,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "blog/Balinesse-Couple-Cleansing.jpg"
+ },
+ "trop-menu-dsc05914": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "blog/sang-spa-tropical-menu-dsc05914.jpeg"
+ },
+ "blog-sound-chakra-crystal-healing": {
+  "w": 1500,
+  "h": 1000,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "blog/Sound-chakra-crystal-healing-.jpg"
+ },
+ "blog-whatsapp-image-2026-04-08-at-14-44-07-1": {
+  "w": 1280,
+  "h": 853,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "blog/WhatsApp-Image-2026-04-08-at-14.44.07-1.jpeg"
+ },
+ "blog-whatsapp-image-2026-04-08-at-14-44-07": {
+  "w": 853,
+  "h": 1280,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "blog/WhatsApp-Image-2026-04-08-at-14.44.07.jpeg"
+ },
+ "blog-whatsapp-image-2026-04-08-at-14-44-08": {
+  "w": 1280,
+  "h": 960,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "blog/WhatsApp-Image-2026-04-08-at-14.44.08.jpeg"
+ },
+ "award-10-1-228x300-2": {
+  "w": 228,
+  "h": 300,
+  "sizes": [
+   800
+  ],
+  "from": "awards/award-10-1-228x300-2.jpeg"
+ },
+ "award-11-229x300-2": {
+  "w": 229,
+  "h": 300,
+  "sizes": [
+   800
+  ],
+  "from": "awards/award-11-229x300-2.jpeg"
+ },
+ "award-12-228x300-2": {
+  "w": 228,
+  "h": 300,
+  "sizes": [
+   800
+  ],
+  "from": "awards/award-12-228x300-2.jpeg"
+ },
+ "award-3-1-239x300-1": {
+  "w": 239,
+  "h": 300,
+  "sizes": [
+   800
+  ],
+  "from": "awards/award-3-1-239x300-1.jpeg"
+ },
+ "award-6-237x300-2": {
+  "w": 237,
+  "h": 300,
+  "sizes": [
+   800
+  ],
+  "from": "awards/award-6-237x300-2.jpeg"
+ },
+ "award-7-240x300-2": {
+  "w": 240,
+  "h": 300,
+  "sizes": [
+   800
+  ],
+  "from": "awards/award-7-240x300-2.jpeg"
+ },
+ "award-8-228x300-2": {
+  "w": 228,
+  "h": 300,
+  "sizes": [
+   800
+  ],
+  "from": "awards/award-8-228x300-2.jpeg"
+ },
+ "offer-harmony-smiling-couple-bath-832w": {
+  "w": 832,
+  "h": 1580,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "home-campaign/sang-spa-harmony-smiling-couple-bath-832w.webp"
+ },
+ "offer-morning-serenity-side-back-massage-832w": {
+  "w": 832,
+  "h": 1580,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "home-campaign/sang-spa-morning-serenity-side-back-massage-832w.webp"
+ },
+ "offer-rainy-day-herbal-bath-back-desktop-832w": {
+  "w": 832,
+  "h": 1580,
+  "sizes": [
+   800,
+   1600
+  ],
+  "from": "home-campaign/sang-spa-rainy-day-herbal-bath-back-desktop-832w.webp"
+ },
+ "logo-mark": {
+  "w": 192,
+  "h": 187,
+  "sizes": [
+   96,
+   192
+  ],
+  "from": "brand-logo"
+ }
+}

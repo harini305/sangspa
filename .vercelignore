@@ -1,0 +1,5 @@
+docs/
+scripts/
+.taste-skill/
+*.log
+.env*

@@ -1,0 +1,1164 @@
+{
+ "ubud": {
+  "note": "*Price is subject to 17.5% government tax and service",
+  "intro": "Relevant packages can be combined to create a longer, well-balanced session.",
+  "categories": [
+   {
+    "id": "the-best-start",
+    "name": "The Best Start",
+    "items": [
+     {
+      "id": "body-massage-scrub",
+      "name": "Body Massage & Scrub",
+      "duration": "120 min",
+      "totalMin": 120,
+      "price": "IDR 789K ++",
+      "image": "ubud-menu-salinan-body-massage-scrub",
+      "steps": [
+       {
+        "label": "Traditional Balinese Massage",
+        "min": 60
+       },
+       {
+        "label": "Body Scrub",
+        "min": 45
+       },
+       {
+        "label": "Flower Bath",
+        "min": 15
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "eat-pray-love-spa-package",
+      "name": "Eat Pray Love Spa Package",
+      "duration": "4 Hours",
+      "totalMin": 240,
+      "price": "IDR 1.299K ++",
+      "image": "ubud-menu-eat-pray-love-package",
+      "steps": [
+       {
+        "label": "Good Karma Massage",
+        "min": 60
+       },
+       {
+        "label": "Body Scrub",
+        "min": 45
+       },
+       {
+        "label": "Flower Bath",
+        "min": 15
+       },
+       {
+        "label": "Facial",
+        "min": 60
+       },
+       {
+        "label": "Hair Spa",
+        "min": 60
+       }
+      ],
+      "extra": [
+       "✦ Enjoy complimentary food and drinks (choose your menu when booking)"
+      ]
+     },
+     {
+      "id": "combination-massage",
+      "name": "Combination Massage",
+      "duration": "90 min",
+      "totalMin": 90,
+      "price": "IDR 689K ++",
+      "image": "ubud-menu-combination-massage",
+      "steps": [
+       {
+        "label": "Balinese Massage & Reflexology",
+        "min": 90
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "traditional-balinese-massage",
+      "name": "Traditional Balinese Massage",
+      "duration": "90 min",
+      "totalMin": 90,
+      "price": "IDR 689K ++",
+      "image": "ubud-menu-dsc05914",
+      "steps": [
+       {
+        "label": "Traditional Balinese Massage",
+        "min": 90
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "good-karma-body-massage",
+      "name": "Good Karma Body Massage",
+      "duration": "90 min",
+      "totalMin": 90,
+      "price": "IDR 999K ++",
+      "image": "ubud-menu-good-karma-body-massage",
+      "steps": [
+       {
+        "label": "4 Hands Body Massage",
+        "min": 90
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "the-self-reward",
+    "name": "The Self Reward",
+    "items": [
+     {
+      "id": "intuitive-relaxing-massage",
+      "name": "Intuitive Relaxing Massage",
+      "duration": "120 min",
+      "totalMin": 120,
+      "price": "IDR 1.799K",
+      "image": "ubud-menu-intuitive-relaxing-massage",
+      "steps": [
+       {
+        "label": "Intuitive Relaxing Massage",
+        "min": 90
+       },
+       {
+        "label": "Crystal Healing Session",
+        "min": 15
+       },
+       {
+        "label": "Flower Bath",
+        "min": 15
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "relaxing-spa-package",
+      "name": "Relaxing Spa Package",
+      "duration": "3.5 Hours",
+      "totalMin": 210,
+      "price": "IDR 1.199K ++",
+      "image": "ubud-menu-realxing-spa-package",
+      "steps": [
+       {
+        "label": "Hot Stone Massage",
+        "min": 90
+       },
+       {
+        "label": "Facial",
+        "min": 60
+       },
+       {
+        "label": "Hair Spa",
+        "min": 60
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "holistic-spa-package",
+      "name": "Holistic Spa Package",
+      "duration": "5 Hours",
+      "totalMin": 300,
+      "price": "IDR 1.849K ++",
+      "image": "ubud-menu-holistic-spa-package",
+      "steps": [
+       {
+        "label": "Traditional Balinese Massage",
+        "min": 90
+       },
+       {
+        "label": "Body Scrub",
+        "min": 45
+       },
+       {
+        "label": "Body Mask",
+        "min": 15
+       },
+       {
+        "label": "Flower Bath",
+        "min": 30
+       },
+       {
+        "label": "Facial",
+        "min": 60
+       },
+       {
+        "label": "Hair Spa",
+        "min": 60
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "honeymoon-package",
+      "name": "Honeymoon Package",
+      "duration": "3.5 Hours",
+      "totalMin": 210,
+      "price": "IDR 1.989K ++ /couple",
+      "image": "ubud-menu-salinan-eat-pray-love-spa-package",
+      "steps": [
+       {
+        "label": "Traditional Balinese Massage",
+        "min": 75
+       },
+       {
+        "label": "Body Scrub",
+        "min": 45
+       },
+       {
+        "label": "Romantic Flower Bath",
+        "min": 30
+       },
+       {
+        "label": "Hair Spa",
+        "min": 60
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "the-body-mind-reset",
+    "name": "The Body Mind Reset",
+    "items": [
+     {
+      "id": "hot-stone-body-massage",
+      "name": "Hot Stone Body Massage",
+      "duration": "90 min",
+      "totalMin": 90,
+      "price": "IDR 829K ++",
+      "image": "ubud-menu-hot-stone-body-massage",
+      "steps": [
+       {
+        "label": "Hot Stone Massage Therapy",
+        "min": 90
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "bali-reflexology-massage",
+      "name": "Bali Reflexology Massage",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 349K ++",
+      "image": "ubud-menu-dsc03199",
+      "steps": [
+       {
+        "label": "Foot & Leg Reflexology",
+        "min": 60
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "tension-relief-massage",
+      "name": "Tension Relief Massage",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 439K ++",
+      "image": "ubud-menu-bali-reflexology-massage",
+      "steps": [
+       {
+        "label": "Back, Neck & Shoulder Massage",
+        "min": 60
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "the-self-care",
+    "name": "The Self Care",
+    "items": [
+     {
+      "id": "body-massage-mask",
+      "name": "Body Massage & Mask",
+      "duration": "120 min",
+      "totalMin": 120,
+      "price": "IDR 789K ++",
+      "image": "ubud-menu-body-massage-mask",
+      "steps": [
+       {
+        "label": "Combination Massage",
+        "min": 90
+       },
+       {
+        "label": "Body Mask",
+        "min": 15
+       },
+       {
+        "label": "Flower Bath",
+        "min": 15
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "body-massage-scrub-mask",
+      "name": "Body Massage Scrub & Mask",
+      "duration": "135 min",
+      "totalMin": 135,
+      "price": "IDR 829K ++",
+      "image": "ubud-menu-dsc02715",
+      "steps": [
+       {
+        "label": "Traditional Balinese Massage",
+        "min": 60
+       },
+       {
+        "label": "Body Scrub",
+        "min": 45
+       },
+       {
+        "label": "Body Mask",
+        "min": 15
+       },
+       {
+        "label": "Flower Bath",
+        "min": 15
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "face-and-haircare",
+    "name": "Face and Haircare",
+    "items": [
+     {
+      "id": "aromatic-facial",
+      "name": "Aromatic Facial",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 289K ++",
+      "image": "ubud-menu-aromatic-facial",
+      "steps": [
+       {
+        "label": "Cleansing, Massage & Mask",
+        "min": 60
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "honey-cucumber-facial",
+      "name": "Honey & Cucumber Facial",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 299K ++",
+      "image": "ubud-menu-honey-cucumber-facial",
+      "steps": [
+       {
+        "label": "Sensitive Skin Treatment",
+        "min": 60
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "hair-spa",
+      "name": "Hair Spa",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 309K ++",
+      "image": "ubud-menu-hair-spa",
+      "steps": [
+       {
+        "label": "Traditional Creambath",
+        "min": 60
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "bliss-hair-wash",
+      "name": "Bliss Hair Wash",
+      "duration": "30 min",
+      "totalMin": 30,
+      "price": "IDR 229K ++",
+      "image": "ubud-menu-bliss-hair-wash",
+      "steps": [
+       {
+        "label": "Wash & Scalp Massage",
+        "min": 30
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "massage-course",
+    "name": "Massage Course",
+    "items": [
+     {
+      "id": "4-hours-massage-course",
+      "name": "4 Hours Massage Course",
+      "duration": "4 Hours",
+      "totalMin": 240,
+      "price": "IDR 2.199K ++",
+      "image": null,
+      "steps": [
+       {
+        "label": "1-on-1 Training & Model Included",
+        "min": null
+       },
+       {
+        "label": "Modul & Video Access Included",
+        "min": null
+       },
+       {
+        "label": "Certificate Included",
+        "min": null
+       },
+       {
+        "label": "Drink, Fruit Salad & Lunch Included",
+        "min": null
+       },
+       {
+        "label": "Free Massage Treatment 1 Hour",
+        "min": null
+       },
+       {
+        "label": "Extra Hour (Optional) + IDR 450K",
+        "min": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "6-hours-massage-course",
+      "name": "6 Hours Massage Course",
+      "duration": "6 Hours",
+      "totalMin": 360,
+      "price": "IDR 3.539K ++",
+      "image": null,
+      "steps": [
+       {
+        "label": "1-on-1 Training & Model Included",
+        "min": null
+       },
+       {
+        "label": "Modul & Video Access Included",
+        "min": null
+       },
+       {
+        "label": "Certificate Included",
+        "min": null
+       },
+       {
+        "label": "Drink, Fruit Salad & Lunch Included",
+        "min": null
+       },
+       {
+        "label": "Free Massage Treatment 1 Hour",
+        "min": null
+       },
+       {
+        "label": "Extra Hour (Optional) + IDR 400K",
+        "min": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "10-hours-massage-course",
+      "name": "10 Hours Massage Course",
+      "duration": "2 Days",
+      "totalMin": null,
+      "price": "IDR 5.359K ++",
+      "image": null,
+      "steps": [
+       {
+        "label": "1-on-1 Training & Model Included",
+        "min": null
+       },
+       {
+        "label": "Modul & Video Access Included",
+        "min": null
+       },
+       {
+        "label": "Certificate & Special Gift Included",
+        "min": null
+       },
+       {
+        "label": "Drink, Fruit Salad & Lunch (2x) Included",
+        "min": null
+       },
+       {
+        "label": "Free Massage Treatment 1.5 Hours",
+        "min": null
+       },
+       {
+        "label": "Extra Hour (Optional) + IDR 350K",
+        "min": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "12-hours-massage-course",
+      "name": "12 Hours Massage Course",
+      "duration": "3 Days",
+      "totalMin": null,
+      "price": "IDR 7.139K ++",
+      "image": null,
+      "steps": [
+       {
+        "label": "1-on-1 Training & Model Included",
+        "min": null
+       },
+       {
+        "label": "Modul & Video Access Included",
+        "min": null
+       },
+       {
+        "label": "Certificate & Special Gift Included",
+        "min": null
+       },
+       {
+        "label": "Drink, Fruit Salad & Lunch (2x) Included",
+        "min": null
+       },
+       {
+        "label": "Free Massage Treatment 2 Hours",
+        "min": null
+       },
+       {
+        "label": "Yoga & Meditation Class Included",
+        "min": null
+       },
+       {
+        "label": "Extra Hour (Optional) + IDR 300K",
+        "min": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   }
+  ]
+ },
+ "tropical": {
+  "note": "*Price is subject to 17.5% government tax and service",
+  "intro": "Relevant packages can be combined to create a longer, well-balanced session.",
+  "categories": [
+   {
+    "id": "effortless-relaxation-start-here",
+    "name": "Effortless Relaxation, Start Here",
+    "items": [
+     {
+      "id": "body-relief-skin-refresh",
+      "name": "Body Relief & Skin Refresh",
+      "duration": "120 min",
+      "totalMin": 120,
+      "price": "IDR 789K ++",
+      "image": "trop-menu-salinan-body-massage-scrub",
+      "steps": [
+       {
+        "label": "Traditional Balinese Massage",
+        "min": 60
+       },
+       {
+        "label": "Body Scrub",
+        "min": 45
+       },
+       {
+        "label": "Flower Bath",
+        "min": 15
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "tropical-deep-reset-signature",
+      "name": "Tropical Deep Reset (Signature)",
+      "duration": "4 hours",
+      "totalMin": 240,
+      "price": "IDR 1.299K ++",
+      "image": "trop-menu-salinan-eat-pray-love-spa-package",
+      "steps": [
+       {
+        "label": "Good Karma Massage",
+        "min": 60
+       },
+       {
+        "label": "Body Scrub",
+        "min": 45
+       },
+       {
+        "label": "Flower Bath",
+        "min": 15
+       },
+       {
+        "label": "Facial",
+        "min": 60
+       },
+       {
+        "label": "Hair Spa",
+        "min": 60
+       }
+      ],
+      "extra": [
+       "✦ Enjoy complimentary food and drinks (choose your menu when booking)"
+      ]
+     },
+     {
+      "id": "combination-body-relief",
+      "name": "Combination Body Relief",
+      "duration": "90 min",
+      "totalMin": 90,
+      "price": "IDR 689K ++",
+      "image": "trop-menu-salinan-combination-massage",
+      "steps": [
+       {
+        "label": "Balinese Massage & Reflexology",
+        "min": 90
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "full-body-relief-massage",
+      "name": "Full Body Relief Massage",
+      "duration": "90 min",
+      "totalMin": 90,
+      "price": "IDR 689K ++",
+      "image": "trop-menu-traditional-balinese-massage",
+      "steps": [
+       {
+        "label": "Full Body Relief Massage",
+        "min": 90
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "good-karma-body-massage",
+      "name": "Good Karma Body Massage",
+      "duration": "90 min",
+      "totalMin": 90,
+      "price": "IDR 999K ++",
+      "image": "trop-menu-good-karma",
+      "steps": [
+       {
+        "label": "4 Hands Body Massage",
+        "min": 90
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "signature-treatment",
+    "name": "Signature Treatment",
+    "items": [
+     {
+      "id": "intuitive-relaxing-massage",
+      "name": "Intuitive Relaxing Massage",
+      "duration": "120 min",
+      "totalMin": 120,
+      "price": "IDR 1.799K",
+      "image": "trop-menu-intuitive-relaxing-massage",
+      "steps": [
+       {
+        "label": "Intuitive Relaxing Massage",
+        "min": 90
+       },
+       {
+        "label": "Crystal Healing Session",
+        "min": 15
+       },
+       {
+        "label": "Flower Bath",
+        "min": 15
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "seven-chakra-crystal-healing",
+      "name": "Seven Chakra Crystal Healing",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 649K",
+      "image": "trop-seven-chakra-crystal-healing-1",
+      "steps": [],
+      "extra": []
+     },
+     {
+      "id": "sound-chakra-crystal-healing",
+      "name": "Sound Chakra Crystal Healing",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 1.129K",
+      "image": "trop-sound-chakra-crystal-healing-1-1",
+      "steps": [],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "spa-package",
+    "name": "Spa Package",
+    "items": [
+     {
+      "id": "relaxing-spa-package",
+      "name": "Relaxing Spa Package",
+      "duration": "3.5 hours",
+      "totalMin": 210,
+      "price": "IDR 1.199K ++",
+      "image": "trop-menu-realxing-spa-package",
+      "steps": [
+       {
+        "label": "Hot Stone Massage",
+        "min": 90
+       },
+       {
+        "label": "Facial",
+        "min": 60
+       },
+       {
+        "label": "Hair Spa",
+        "min": 60
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "holistic-spa-package",
+      "name": "Holistic Spa Package",
+      "duration": "5 hours",
+      "totalMin": 300,
+      "price": "IDR 1.849K ++",
+      "image": "trop-menu-holistic-spa-package",
+      "steps": [
+       {
+        "label": "Traditional Balinese Massage",
+        "min": 90
+       },
+       {
+        "label": "Body Scrub",
+        "min": 45
+       },
+       {
+        "label": "Body Mask",
+        "min": 15
+       },
+       {
+        "label": "Flower Bath",
+        "min": 30
+       },
+       {
+        "label": "Facial",
+        "min": 60
+       },
+       {
+        "label": "Hair Spa",
+        "min": 60
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "honeymoon-package-couple",
+      "name": "Honeymoon Package (Couple)",
+      "duration": "3.5 hours",
+      "totalMin": 210,
+      "price": "IDR 1.989K ++ /couple",
+      "image": "trop-fac-3-couple-room-sst",
+      "steps": [
+       {
+        "label": "Traditional Balinese Massage",
+        "min": 75
+       },
+       {
+        "label": "Body Scrub",
+        "min": 45
+       },
+       {
+        "label": "Romantic Flower Bath",
+        "min": 30
+       },
+       {
+        "label": "Hair Spa",
+        "min": 60
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "spa-treatments",
+    "name": "Spa Treatments",
+    "items": [
+     {
+      "id": "hot-stone-massage",
+      "name": "Hot Stone Massage",
+      "duration": "90 min",
+      "totalMin": 90,
+      "price": "IDR 829K ++",
+      "image": "trop-menu-ho6t-stone",
+      "steps": [
+       {
+        "label": "Foot Wash",
+        "min": 2
+       },
+       {
+        "label": "Heated Stone Therapy",
+        "min": 30
+       },
+       {
+        "label": "Flowing Massage",
+        "min": 60
+       },
+       {
+        "label": "Shower",
+        "min": 7
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "bali-reflexology-massage",
+      "name": "Bali Reflexology Massage",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 349K ++",
+      "image": "trop-moment-dsc01803",
+      "steps": [
+       {
+        "label": "Foot Wash",
+        "min": 2
+       },
+       {
+        "label": "Bali Reflexology Massage",
+        "min": 60
+       },
+       {
+        "label": "Shower",
+        "min": 7
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "tension-relief-massage",
+      "name": "Tension Relief Massage",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 439K ++",
+      "image": "trop-menu-salinan-traditional-balinese-massage",
+      "steps": [
+       {
+        "label": "Foot Wash",
+        "min": 2
+       },
+       {
+        "label": "Tension Relief Massage",
+        "min": 60
+       },
+       {
+        "label": "Shower",
+        "min": 7
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "body-care-treatments",
+    "name": "Body Care Treatments",
+    "items": [
+     {
+      "id": "body-massage-mask",
+      "name": "Body Massage & Mask",
+      "duration": "120 min",
+      "totalMin": 120,
+      "price": "IDR 789K ++",
+      "image": "trop-menu-body-massage-scrub-mask1",
+      "steps": [
+       {
+        "label": "Combination Massage",
+        "min": 90
+       },
+       {
+        "label": "Body Mask",
+        "min": 15
+       },
+       {
+        "label": "Flower Bath",
+        "min": 15
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "body-massage-scrub-mask",
+      "name": "Body Massage Scrub & Mask",
+      "duration": "135 min",
+      "totalMin": 135,
+      "price": "IDR 829K ++",
+      "image": "trop-menu-body-massage-scrub-mask",
+      "steps": [
+       {
+        "label": "Traditional Balinese Massage",
+        "min": 60
+       },
+       {
+        "label": "Body Scrub",
+        "min": 45
+       },
+       {
+        "label": "Body Mask",
+        "min": 15
+       },
+       {
+        "label": "Flower Bath",
+        "min": 15
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "facials-hair-treatments",
+    "name": "Facials & Hair Treatments",
+    "items": [
+     {
+      "id": "aromatic-facial",
+      "name": "Aromatic Facial",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 289K ++",
+      "image": "trop-menu-aromatic-facial",
+      "steps": [
+       {
+        "label": "Aromatic Facial",
+        "min": 60
+       },
+       {
+        "label": "Shower",
+        "min": 7
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "honey-cucumber-facial",
+      "name": "Honey & Cucumber Facial",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 299K ++",
+      "image": "trop-menu-honey-cucumber-facial",
+      "steps": [
+       {
+        "label": "Honey & Cucumber Facial",
+        "min": 60
+       },
+       {
+        "label": "Shower",
+        "min": 7
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "hair-spa",
+      "name": "Hair Spa",
+      "duration": "60 min",
+      "totalMin": 60,
+      "price": "IDR 309K ++",
+      "image": "trop-menu-hair-spa",
+      "steps": [
+       {
+        "label": "Hair Spa",
+        "min": 60
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "bliss-hair-wash",
+      "name": "Bliss Hair Wash",
+      "duration": "30 min",
+      "totalMin": 30,
+      "price": "IDR 229K ++",
+      "image": "trop-menu-bliss-hair-wash",
+      "steps": [
+       {
+        "label": "Bliss Hair Wash",
+        "min": 30
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "id": "massage-course",
+    "name": "Massage Course",
+    "items": [
+     {
+      "id": "4-hours-massage-course",
+      "name": "4 Hours Massage Course",
+      "duration": "",
+      "totalMin": null,
+      "price": "IDR 2.199K ++",
+      "image": null,
+      "steps": [
+       {
+        "label": "1-on-1 Training & Model Included",
+        "min": null
+       },
+       {
+        "label": "Modul & Video Access Included",
+        "min": null
+       },
+       {
+        "label": "Certificate Included",
+        "min": null
+       },
+       {
+        "label": "Drink, Fruit Salad & Lunch Included",
+        "min": null
+       },
+       {
+        "label": "Free Massage Treatment 1 Hour",
+        "min": null
+       },
+       {
+        "label": "Extra Hour (Optional) + IDR 450K",
+        "min": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "6-hours-massage-course",
+      "name": "6 Hours Massage Course",
+      "duration": "",
+      "totalMin": null,
+      "price": "IDR 3.539K ++",
+      "image": null,
+      "steps": [
+       {
+        "label": "1-on-1 Training & Model Included",
+        "min": null
+       },
+       {
+        "label": "Modul & Video Access Included",
+        "min": null
+       },
+       {
+        "label": "Certificate Included",
+        "min": null
+       },
+       {
+        "label": "Drink, Fruit Salad & Lunch Included",
+        "min": null
+       },
+       {
+        "label": "Free Massage Treatment 1 Hour",
+        "min": null
+       },
+       {
+        "label": "Extra Hour (Optional) + IDR 400K",
+        "min": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "10-hours-massage-course",
+      "name": "10 Hours Massage Course",
+      "duration": "",
+      "totalMin": null,
+      "price": "IDR 5.359K ++",
+      "image": null,
+      "steps": [
+       {
+        "label": "1-on-1 Training & Model Included",
+        "min": null
+       },
+       {
+        "label": "Modul & Video Access Included",
+        "min": null
+       },
+       {
+        "label": "Certificate & Special Gift Included",
+        "min": null
+       },
+       {
+        "label": "Drink, Fruit Salad & Lunch (2x) Included",
+        "min": null
+       },
+       {
+        "label": "Free Massage Treatment 1.5 Hours",
+        "min": null
+       },
+       {
+        "label": "Extra Hour (Optional) + IDR 350K",
+        "min": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "id": "12-hours-massage-course",
+      "name": "12 Hours Massage Course",
+      "duration": "",
+      "totalMin": null,
+      "price": "IDR 7.139K ++",
+      "image": null,
+      "steps": [
+       {
+        "label": "1-on-1 Training & Model Included",
+        "min": null
+       },
+       {
+        "label": "Modul & Video Access Included",
+        "min": null
+       },
+       {
+        "label": "Certificate & Special Gift Included",
+        "min": null
+       },
+       {
+        "label": "Drink, Fruit Salad & Lunch (2x) Included",
+        "min": null
+       },
+       {
+        "label": "Free Massage Treatment 2 Hours",
+        "min": null
+       },
+       {
+        "label": "Yoga & Meditation Class Included",
+        "min": null
+       },
+       {
+        "label": "Extra Hour (Optional) + IDR 300K",
+        "min": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   }
+  ]
+ }
+}
