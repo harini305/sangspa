@@ -7,3 +7,6 @@ out/
 .taste-skill/
 # Audit evidence, originals and working notes stay local only
 docs/
+
+.vercel
+.env*
