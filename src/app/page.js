@@ -57,15 +57,19 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="sec t-forest moments" aria-labelledby="moments-title" data-assemble>
-        <div className="wrap">
-          <div className="sec-head" data-reveal>
-            <h2 id="moments-title" data-r>Moments at Sang Spa</h2>
-            <p className="lead soft" data-r>Each photograph is a treatment on our menu, with its time and price.</p>
+      {/* Plain wrapper: GSAP pinning moves the section into a pin-spacer, so React must
+          remove this div (whose parent never changes) when leaving the page, or navigation crashes. */}
+      <div>
+        <section className="sec t-forest moments" aria-labelledby="moments-title" data-assemble>
+          <div className="wrap">
+            <div className="sec-head" data-reveal>
+              <h2 id="moments-title" data-r>Moments at Sang Spa</h2>
+              <p className="lead soft" data-r>Each photograph is a treatment on our menu, with its time and price.</p>
+            </div>
+            <TagTiles items={gallery} cols={4} reveal={false} className="moments__tags" />
           </div>
-          <TagTiles items={gallery} cols={4} reveal={false} className="moments__tags" />
-        </div>
-      </section>
+        </section>
+      </div>
 
       <section id="membership" className="sec t-paper membership" aria-labelledby="member-title">
         <div className="wrap">
